@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An Excel-based SuperStore sales and profitability analysis portfolio project by Anusha Anga.">
+  <title>SuperStore Sales &amp; Profitability Analysis | Anusha Anga</title>
+  <style>
+    :root{--navy:#14213d;--blue:#2563eb;--ink:#1f2937;--muted:#64748b;--bg:#f4f7fb;--card:#fff;--line:#e2e8f0;--green:#0f766e}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+    .hero{background:linear-gradient(135deg,#14213d,#1d4ed8);color:#fff;padding:64px 22px 54px}
+    .wrap{max-width:1060px;margin:auto;padding:0 22px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:#bfdbfe}
+    h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:12px 0 18px}h2{color:var(--navy);font-size:26px;margin:0 0 18px}h3{color:var(--navy);margin:0 0 8px}
+    .hero p{max-width:760px;color:#e0e7ff;font-size:18px}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:11px 17px;background:#fff;color:#1d4ed8}.btn.secondary{background:transparent;border:1px solid #bfdbfe;color:#fff}
+    main{padding:34px 0 60px}.section{margin:0 0 28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 6px 22px rgba(15,23,42,.04)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.metric{padding:18px;border:1px solid var(--line);border-radius:10px;background:#f8fafc}
+    .metric strong{display:block;font-size:25px;color:var(--blue);line-height:1.3}.metric span{font-size:13px;color:var(--muted)}
+    ul{padding-left:22px}li{margin:5px 0}.tag{display:inline-block;padding:4px 10px;background:#e0e7ff;color:#1e40af;border-radius:20px;font-size:13px;font-weight:700;margin:3px 5px 3px 0}
+    figure{margin:18px 0}figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px}figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+    .note{border-left:4px solid #f59e0b;background:#fffbeb;padding:14px 17px;border-radius:6px}
+    .foot{text-align:center;color:var(--muted);padding:22px;font-size:14px}
+    a{color:var(--blue)}@media(max-width:600px){.hero{padding:42px 0}.section{padding:20px}.links .btn{width:100%;text-align:center}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Data Analytics Portfolio Project · 01</div>
+      <h1>SuperStore Sales &amp;<br>Profitability Analysis</h1>
+      <p>An Excel-based analysis of e-commerce transactions to review sales performance, profitability, regional results, and product performance through business KPIs and a dashboard.</p>
+      <div class="links">
+        <a class="btn" href="SuperStore_Portfolio_Final.xlsx">View / Download Excel Workbook</a>
+        <a class="btn secondary" href="https://github.com/anusha-anga/superstore-sales-profitability-analysis">Project Repository</a>
+        <a class="btn secondary" href="https://github.com/anusha-anga/data-analytics-portfolio">Main Portfolio</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="section">
+      <h2>Business Problem</h2>
+      <p>How is the sample e-commerce business performing across revenue, profitability, regions, and products? The analysis organises transaction-level data into performance indicators and dashboard views that a business stakeholder can review.</p>
+      <h3>Questions explored</h3>
+      <ul>
+        <li>What revenue, profit, and order volume are recorded in the dataset?</li>
+        <li>How does revenue vary across geographic regions?</li>
+        <li>How do monthly sales and product/category results compare?</li>
+        <li>Which data-quality issues should be resolved before final business reporting?</li>
+      </ul>
+    </section>
+    <section class="section">
+      <h2>Project Snapshot</h2>
+      <div class="grid">
+        <div class="metric"><strong>499</strong><span>Cleaned transaction records</span></div>
+        <div class="metric"><strong>$131,404.67</strong><span>Dashboard total revenue</span></div>
+        <div class="metric"><strong>$38,459.01</strong><span>Recorded profit</span></div>
+        <div class="metric"><strong>29.27%</strong><span>Dashboard profit margin</span></div>
+      </div>
+      <p style="margin-top:18px"><span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span><span class="tag">PivotTables</span><span class="tag">KPI Reporting</span><span class="tag">Dashboard</span></p>
+      <p>Dataset fields include order ID and date, customer ID, product, category, region, quantity, unit price, discount, revenue, cost, profit, and order status.</p>
+    </section>
+    <section class="section">
+      <h2>Dashboard Preview</h2>
+      <figure><img src="dashboard-overview.png" alt="Overview of the SuperStore Excel dashboard"><figcaption>Dashboard overview: headline business metrics and sales performance visuals.</figcaption></figure>
+      <figure><img src="dashboard-details.png" alt="Detailed charts and analysis from the SuperStore dashboard"><figcaption>Dashboard details: additional performance breakdowns and analysis charts.</figcaption></figure>
+    </section>
+    <section class="section">
+      <h2>Analysis &amp; Deliverables</h2>
+      <ul>
+        <li>Cleaned transaction dataset and data validation checks</li>
+        <li>Revenue, recorded profit, and profit margin KPI reporting</li>
+        <li>Regional sales performance comparison</li>
+        <li>Monthly revenue trend analysis</li>
+        <li>Product and category performance review</li>
+        <li>Excel workbook with analysis sheets and dashboard</li>
+      </ul>
+    </section>
+    <section class="section">
+      <h2>Data Quality &amp; Interpretation</h2>
+      <div class="note"><strong>Important:</strong> Dashboard totals should be interpreted with the repository's reconciliation notes. Two records have invalid or unavailable order dates and cannot be reliably assigned to a month. Monthly analysis covers 497 dated transactions and reports revenue of $130,068.79, while the dashboard reports $131,404.67 across all 499 records. Regional summary totals may also differ from the dashboard total and require reconciliation.</div>
+      <p>The project demonstrates why data validation and transparent metric definitions matter alongside dashboard design.</p>
+    </section>
+    <section class="section">
+      <h2>Project Files &amp; Links</h2>
+      <ul>
+        <li><a href="SuperStore_Portfolio_Final.xlsx">Excel workbook</a> — data, analysis worksheets, and dashboard</li>
+        <li><a href="README.md">Repository README</a> — project overview, KPIs, and data-quality notes</li>
+        <li><a href="https://github.com/anusha-anga/superstore-sales-profitability-analysis">GitHub repository</a> — project files and source documentation</li>
+        <li><a href="https://github.com/anusha-anga">Anusha Anga's GitHub profile</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="foot">Created by Anusha Anga · Data Analytics Portfolio</footer>
+</body>
+</html>
